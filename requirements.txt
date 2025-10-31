@@ -1,0 +1,14 @@
+torch>=2.0.0
+torchaudio
+librosa
+numpy
+pandas
+scikit-learn
+matplotlib
+seaborn
+tqdm
+timm
+soundfile
+torchmetrics
+sounddevice
+ipywidgets
